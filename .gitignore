@@ -1,0 +1,12 @@
+# Dart/Flutter
+.dart_tool/
+.packages
+build/
+pubspec.lock
+# Platform folders are generated on first clone (see README); regenerate, don't commit, until F0.4 pins them.
+android/
+ios/
+# IDE
+.idea/
+*.iml
+.vscode/

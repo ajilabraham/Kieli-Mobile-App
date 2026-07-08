@@ -31,9 +31,11 @@ class _FoundationScreen extends StatelessWidget {
       body: Center(
         child: Semantics(
           label: 'Kieli. Work. Learn. Belong.',
-          child: const Text(
-            'Kieli',
-            style: TextStyle(fontSize: 40, fontWeight: FontWeight.w700),
+          child: const ExcludeSemantics(
+            child: Text(
+              'Kieli',
+              style: TextStyle(fontSize: 40, fontWeight: FontWeight.w700),
+            ),
           ),
         ),
       ),
